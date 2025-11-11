@@ -1,91 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kartu Jira</title>
-  <style>
-    body {
-      background-color: #f5f6fa;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      font-family: Arial, sans-serif;
-    }
-
-    .card {
-      width: 420px;
-      background-color: #fff;
-      border-radius: 12px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card-content {
-      display: flex;
-      align-items: flex-start;
-     
-      padding: 20px 24px;
-    }
-
-    .card-content img {
-      width: 40px;
-      height: 40px;
-    }
-
-   
-
-   
-    .text-content p {
-      margin: 6px 0 0;
-      color: #555;
-      font-size: 14px;
-      line-height: 1.4;
-     
-    }
-
-    .card-divider {
-      border-top: 1px solid #e6e6e6;
-    }
-
-    .card-bottom {
-      padding: 14px 24px;
-    }
-
-    .connect-btn {
-      background-color: #fff;
-      border-radius: 12px;
-      
-      padding: 8px 16px;
-      border-radius: 8px;
-      border-color: #e6e6e6;
-    
-    
-    }
-
-   
-
-   
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
+    <style>
+        .container{
+            width: 360px;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 5px #5f5d5d;
+            border-radius: 10px;
+            margin: auto;
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+        }
+        .connect{
+            width: 90px;
+            height: 30px;
+            border: 1px solid grey;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        
+    </style>
 </head>
 <body>
-
-  <div class="card">
-    <div class="card-content">
-      <div class="text-content">
-        <img src="https://cdn.worldvectorlogo.com/logos/jira-3.svg" alt="Jira Logo">
-        <h3>Jira</h3>
+    <div class="container">
+    <div class="header">
+        <img src="logo.png" alt="">
+        <i class="hgi hgi-stroke hgi-logout-01"></i>
+    </div>
+        <h2>Jira</h2>
         <p>Project management for agile teams, tracking issues and tasks.</p>
-      </div>
-      <img class="open-icon" src="https://www.svgrepo.com/show/486404/arrow-up-right.svg" alt="Open Icon">
-    </div>
-    <div class="card-divider"></div>
-    <div class="card-bottom">
-      <button class="connect-btn">Connect</button>
-    </div>
-  </div>
-
+        <hr>
+    <div class="connect">
+        <i class="hgi hgi-stroke hgi-pathfinder-crop"></i>
+        <span>Connect</span>
+    </div> 
+    </div> 
 </body>
 </html>
